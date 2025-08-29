@@ -4,8 +4,8 @@ Aqui podras encontrar todas las secciones para poder implementar tu proyecto de 
 
 ## Indice de navegacion
 
-[Explicacion del proyecto](/Proyecto)
+[Explicacion del proyecto](./Proyecto)
 
-[Arquitecturadel proyecto](/Arquitectura)
+[Arquitecturadel proyecto](./Arquitectura)
 
-[Documentaciondel proyecto](/Documentacion)
+[Documentaciondel proyecto](./Documentacion)
